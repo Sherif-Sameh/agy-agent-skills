@@ -1,7 +1,6 @@
 ---
 name: fire-cli
 description: Build Python CLIs with the fire library for automatic positional/named argument parsing and --help pages. Use when creating a new Python CLI, converting a script into a CLI, or asked to use fire. Do not use if the project already uses or explicitly requests argparse, click, or typer.
-disable-model-invocation: true
 ---
 # Fire CLI
 
