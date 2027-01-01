@@ -21,8 +21,8 @@ Update the plan in place (record state, not session history):
 
 ## TODO.md
 
-If TODO.md exists, identify Active items completed in this session (whether or not they belong to this plan). List them and ask the user to confirm before removing them. Remove only confirmed items from Active; leave Queued and Blocked untouched.
+If TODO.md exists, identify Active items completed in this session (whether or not they belong to this plan). List them and ask the user to confirm before moving them. Move only confirmed items from Active to Done; leave Queued, Blocked, and existing Done items untouched.
 
 ## Response
 
-Reply with only: steps completed, where the next session starts, which TODO items were removed, and anything that needs the user. Do not repeat the plan's contents.
+Reply with only: steps completed, where the next session starts, which TODO items moved to Done, and anything that needs the user. Do not repeat the plan's contents.
